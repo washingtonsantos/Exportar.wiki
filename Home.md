@@ -1,13 +1,13 @@
 **Home**
 Exportar
 ***
-**Welcome to the Exportar wiki!**
+**Bem vindo ao Exportar wiki!**
 ***
-**Documentation**
+**Documentação**
 ***
-We will update this wiki whenever possible. The best way to learn how to use this library is to download the sample project and run through the samples. The sample project for version 1.0.5 is available here. The help file is incomplete (I still have lots of comments to make), but it may be useful to explore the classes.
+Vamos atualizar este wiki sempre que possível. A melhor maneira de aprender a usar essa biblioteca é baixar o projeto de amostra e executar as amostras. O projeto de amostra para a versão 1.0.5 está disponível aqui. O arquivo de ajuda está incompleto (ainda tenho muitos comentários para fazer), mas pode ser útil explorar as classes.
 ***
-This library has the purpose of facilitating the export of lists ('object'), a spreadsheet is generated .xlsx.
+Esta biblioteca tem o objetivo de facilitar a exportação de listas ('objeto'), uma planilha é gerada .xlsx.
 
 
 
