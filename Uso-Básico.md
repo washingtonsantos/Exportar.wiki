@@ -20,9 +20,10 @@
 
          //crie o objeto acessando o Método Público Gerar Arquivo
          new Exportar.XLSX().GerarArquivo(pessoas); 
-
-         //Veja outras opções de uso em 
- [Overloads]([Overloads]https://github.com/washingtonsantos/Exportar/wiki/OVERLOADS)    
+         
       } 
  
     }
+
+//Veja outras opções de uso em 
+ [Overloads]([Overloads]https://github.com/washingtonsantos/Exportar/wiki/OVERLOADS)    
