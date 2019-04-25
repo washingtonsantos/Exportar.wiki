@@ -1,0 +1,1 @@
+Retornado Array de  Bytes
