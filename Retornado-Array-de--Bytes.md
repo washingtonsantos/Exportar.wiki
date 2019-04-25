@@ -20,3 +20,6 @@
         var array = exportar.GerarArquivo(pessoas);        
      } 
     }
+
+
+> _Obs: É possível obter retorno de array de byte[] em todos os métodos_
