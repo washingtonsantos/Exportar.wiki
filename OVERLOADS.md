@@ -1,6 +1,6 @@
 **Overload**
 
-**Método**
+**MÉTODOS**
 
 **`public byte[] GerarArquivo<T>(List<T> listaGenerica)`**
 >exportar excel a partir de uma lista genérica
